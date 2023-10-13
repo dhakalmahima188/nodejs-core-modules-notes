@@ -17,9 +17,41 @@ npm i express --save
 npm i -g nodemon
 ```
 
-## DEV dependencies
+#### DEV dependencies
 required only while development : eg nodemon
 
 ```
-npm install --save-dev nodemon```
+npm install --save-dev nodemon
+```
+
+### Include from next file
+```
+object1={
+    name: "Mahima",
+    developer: true
+}
+module.exports=object1;
+```
+```
+const object2 = require ("./second.js")
+console.log("Hello world",object2)
+```
+
+#### Wrapper function
+```
+//module wrapper function
+(function(exports,require,module,__filename,__dirname)
+{//object
+object1={
+    name: "Mahima",
+    developer: true
+
+}
+module.exports=object1;
+})
+```
+##### Automatically happens
+```
+console.log(exports,require,module,__filename,__dirname)
+```
 

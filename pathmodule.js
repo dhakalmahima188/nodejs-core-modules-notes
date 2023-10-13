@@ -1,0 +1,5 @@
+const path= require('path')
+const a= path.basename('/home/mahima/Documents/Node/index.js')
+const b= path.dirname('/home/mahima/Documents/Node/index.js')
+const c= path.extname(__filename)
+console.log(a,b,c)
