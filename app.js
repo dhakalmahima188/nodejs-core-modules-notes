@@ -1,9 +1,9 @@
 const express = require('express');
 const app = express();
-const port = 3000;
+const port = 5008;
 const path = require('path');
 
-dir_name="/home/mahima/Documents/Node"
+dir_name="/home/mahima/Documents/Node/templates"
 
 app.get('/', (req, res) => {
     res.sendFile(path.join(dir_name, 'index.html'));

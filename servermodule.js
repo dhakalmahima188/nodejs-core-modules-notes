@@ -14,7 +14,7 @@ const server = http.createServer((req, res) => {
   } else if (req.url === "/about") {
     res.end("<h1>About: Mahima Dhakal</h1>");
   } else if (req.url === "/check") {
-    const data = fs.readFileSync("index.html");
+    const data = fs.readFileSync("./templates/index.html");
     res.end(data);
   } else {
     res.statusCode = 400;
