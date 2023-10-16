@@ -1,4 +1,4 @@
-# nodejs
+# NodeJs
 Node.js is a runtime environment for executing JavaScript code on the server side. It allows  to use JavaScript for both client-side and server-side scripting, making it possible to build full-stack applications with a single programming language.
 ## use javascript as backend
  * Js: client side scripting :to provide interactivity and manipulate web page elements.
@@ -25,7 +25,7 @@ npm install --save-dev nodemon
 ```
 
 ### Include from next file
-```json
+```c
 object1={
     name: "Mahima",
     developer: true
@@ -85,6 +85,7 @@ console.log(os.version())
 
 ## Filesystem
 ### ASYNC and Non-Blocking I/O
+In Node.js, I/O operations can be performed asynchronously, meaning that they don't block the execution of the program. Instead, they are placed in a queue, and the program continues executing other tasks. When the I/O operation is completed, a callback function is called to handle the result. This is particularly useful for I/O operations that may take a significant amount of time.
 #### Read
 ```c
 const fs= require('fs');
@@ -104,6 +105,8 @@ fs.writeFile("test.txt","mahima is good girl",()=>{
 ```
 
 ### SYNC
+Synchronous I/O operations block the execution of the program until the operation is finished. In Node.js, synchronous operations should be used sparingly, especially for file I/O, as they can lead to performance issues and block the event loop.
+
 #### Read
 
 ```c
@@ -134,7 +137,7 @@ const dotenv = require("dotenv");
 // Load environment variables from the .env file
 dotenv.config();
 const port = process.env.PORT || 8082;
-const server = http.createServer((req, res) => {
+const server = http.createServer((req, one client request but need to communicate ares) => {
   res.statusCode = 200;
 
   if (req.url === "/") {
@@ -167,7 +170,7 @@ const path = require('path');
 dir_name="/home/mahima/Documents/Node/templates"
 
 app.get('/', (req, res) => {
-    res.sendFile(path.join(dir_name, 'index.html'));
+    res.sendFile(path.join(dir_name, 'index.html'));one client request but need to communicate a
 });
 
 app.get('/about', (req, res) => {
@@ -178,3 +181,4 @@ app.listen(port, () => {
     console.log(`Listening on port: ${port}`);
 });
 ```
+Even Javascript completed its promise but he couldnt
